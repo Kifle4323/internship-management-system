@@ -1,4 +1,4 @@
- document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
   const logoutBtn = document.getElementById("logout-btn");
   const profileLink = document.getElementById("profile-link");
   const announcementsList = document.getElementById("announcements");
@@ -51,4 +51,63 @@
 
   renderList(announcementsList, announcements);
   renderList(advisorCommentsList, advisorComments);
+
+  // --- Progress Update Functionality ---
+
+  const progressUpdateForm = document.getElementById("progress-update-form");
+  const progressUpdateText = document.getElementById("progress-update-text");
+  const progressHistoryContainer = document.getElementById("progress-history");
+
+  // Load and display progress history from local storage
+  function loadProgressHistory() {
+    const updates = JSON.parse(localStorage.getItem("progressUpdates")) || [];
+    progressHistoryContainer.innerHTML = ""; // Clear existing content
+
+    if (updates.length === 0) {
+      progressHistoryContainer.innerHTML = "<p>No updates submitted yet.</p>";
+      return;
+    }
+
+    const list = document.createElement("ul");
+    list.className = "list-group";
+
+    updates.slice().reverse().forEach(update => {
+      const item = document.createElement("li");
+      item.className = "list-group-item";
+      item.innerHTML = `
+        <p class="mb-1">${update.text}</p>
+        <small class="text-muted">${new Date(update.timestamp).toLocaleString()}</small>
+      `;
+      list.appendChild(item);
+    });
+
+    progressHistoryContainer.appendChild(list);
+  }
+
+  // Handle progress update form submission
+  if (progressUpdateForm) {
+    progressUpdateForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = progressUpdateText.value.trim();
+
+      if (text) {
+        const newUpdate = {
+          text: text,
+          timestamp: new Date().toISOString(),
+        };
+
+        const updates = JSON.parse(localStorage.getItem("progressUpdates")) || [];
+        updates.push(newUpdate);
+        localStorage.setItem("progressUpdates", JSON.stringify(updates));
+
+        progressUpdateText.value = ""; // Clear textarea
+        loadProgressHistory(); // Refresh history
+      }
+    });
+  }
+
+  // Initial load of progress history
+  if (progressHistoryContainer) {
+    loadProgressHistory();
+  }
 });

@@ -53,7 +53,7 @@
     </div>
 
     <!-- Comments from Advisor -->
-    <div class="card mb-5">
+    <div class="card mb-4">
       <div class="card-header bg-secondary text-white">Comments from Advisor</div>
       <div class="card-body" id="advisor-comments">
         <ul class="list-group">
@@ -61,6 +61,28 @@
           <li class="list-group-item">  </li>
           <li class="list-group-item">  </li>
         </ul>
+      </div>
+    </div>
+
+    <!-- Progress Update Form -->
+    <div class="card mb-4">
+      <div class="card-header bg-info text-white">Submit Progress Update</div>
+      <div class="card-body">
+        <form id="progress-update-form">
+          <div class="mb-3">
+            <label for="progress-update-text" class="form-label">Your Update</label>
+            <textarea class="form-control" id="progress-update-text" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Update</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Progress History -->
+    <div class="card mb-5">
+      <div class="card-header bg-light text-dark">Progress History</div>
+      <div class="card-body" id="progress-history">
+        <!-- History will be loaded here by JavaScript -->
       </div>
     </div>
   </div>
