@@ -1,0 +1,14 @@
+.btn-primary {
+  background-color: #FFC107 !important;
+  border-color: #FFC107 !important;
+}
+.navbar {
+  background-color: #347433 !important; /* your custom color */
+}
+ body {
+  background: linear-gradient(135deg, #f0f0f0 0%, #d9d9d9 50%, #bfbfbf 100%);
+  color: #333333; /* dark gray text for contrast */
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

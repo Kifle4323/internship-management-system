@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Student Progress</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #f4f4f4;
+      padding-top: 50px;
+    }
+    .container {
+      max-width: 700px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container bg-white p-4 shadow rounded">
+    <h3 class="mb-4">Update Student Progress</h3>
+
+    <!-- Select Student -->
+    <div class="mb-3">
+      <label for="student" class="form-label">Select Student</label>
+      <select id="student" class="form-select">
+        <option selected disabled>Choose student</option>
+        <option value="1">John Doe</option>
+        <option value="2">Sara Teklu</option>
+        <option value="3">Ahmed Idris</option>
+        <!-- You will dynamically load this later -->
+      </select>
+    </div>
+
+    <!-- Progress Update -->
+    <div class="mb-3">
+      <label for="progress" class="form-label">Progress Update</label>
+      <textarea class="form-control" id="progress" rows="5" placeholder="Enter project or internship progress..."></textarea>
+    </div>
+
+    <!-- Submit Button -->
+    <button class="btn btn-success w-100" onclick="saveProgress()">Submit Progress</button>
+  </div>
+
+  <script src="../js/main.js">
+    function saveProgress() {
+      // You could send this to the backend later
+      alert("Progress saved successfully!");
+      // Redirect back to dashboard
+      window.location.href = "advisor-dashboard.html";
+    }
+  </script>
+</body>
+</html>

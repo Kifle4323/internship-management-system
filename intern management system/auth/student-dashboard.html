@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <link href="../css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Internship Portal</a>
+      <div>
+        <a id="profile-link" class="btn btn-outline-light me-2" href="#">Profile</a>
+        <button id="logout-btn" class="btn btn-outline-light">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <h2 class="mb-4">Welcome, Student</h2>
+
+    <!-- Assigned Project -->
+    <div class="card mb-4">
+      <div class="card-header bg-success text-white">Assigned Project</div>
+      <div class="card-body">
+        <p><strong>Title:</strong> Designing a Responsive Web Application for Internship Tracking</p>
+      </div>
+    </div>
+
+    <!-- Advisor Information -->
+    <div class="card mb-4">
+      <div class="card-header bg-info text-white">Advisor Information</div>
+      <div class="card-body">
+        <p><strong>Name:</strong> Dr. Eleni Mekonnen</p>
+        <p><strong>Email:</strong> eleni.mekonnen@university.edu</p>
+        <p><strong>Department:</strong> Computer Science</p>
+        <p><strong>Phone:</strong> +251912345678</p>
+      </div>
+    </div>
+
+    <!-- Announcements -->
+    <div class="card mb-4">
+      <div class="card-header bg-warning text-dark">Announcements</div>
+      <div class="card-body" id="announcements">
+        <ul class="list-group">
+          <li class="list-group-item"> Mid-term Report due August 15.</li>
+          <li class="list-group-item"> Internship evaluations begin next week.</li>
+          <li class="list-group-item"> Submit your progress update by Friday!</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Comments from Advisor -->
+    <div class="card mb-5">
+      <div class="card-header bg-secondary text-white">Comments from Advisor</div>
+      <div class="card-body" id="advisor-comments">
+        <ul class="list-group">
+          <li class="list-group-item">  </li>
+          <li class="list-group-item">  </li>
+          <li class="list-group-item">  </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/student-dashboard.js"></script>
+</body>
+</html>

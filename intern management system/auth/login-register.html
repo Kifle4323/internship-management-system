@@ -1,0 +1,127 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Authentication Page</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <style>
+    body {
+      background: #E9E9E9;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .auth-box {
+      background: white;
+      border-radius: 1rem;
+      padding: 2rem;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .auth-title {
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .toggle-link {
+      color: #6c5ce7;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    #register-form {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="auth-box">
+    <h2 class="auth-title" id="form-title">Login</h2>
+
+    <!-- Login Form -->
+    <form id="login-form">
+      <div class="mb-3">
+        <label for="login-role" class="form-label">Login as</label>
+        <select class="form-select" id="login-role">
+          <option value="student">Student</option>
+          <option value="advisor">Advisor</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="login-email" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="login-email" placeholder="Enter email" required>
+      </div>
+      <div class="mb-3">
+        <label for="login-password" class="form-label">Password</label>
+        <input type="password" class="form-control" id="login-password" placeholder="Password" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100" id="login-btn">Login</button>
+      <div class="mt-3 text-center">
+        Don’t have an account?
+        <span class="toggle-link" id="show-register">Register</span>
+      </div>
+    </form>
+
+    <!-- Register Form -->
+    <form id="register-form">
+      <div class="mb-3">
+        <label for="fullName" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="fullName" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="register-email" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="register-email" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="register-password" class="form-label">Password</label>
+        <input type="password" class="form-control" id="register-password" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="department" class="form-label">Department</label>
+        <input type="text" class="form-control" id="department" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="year" class="form-label">Year of Study</label>
+        <select class="form-select" id="year" required>
+          <option value="">-- Select Year --</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+          <option>4th Year</option>
+          <option>5th Year</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="institute" class="form-label">Institute / University</label>
+        <input type="text" class="form-control" id="institute" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="cv" class="form-label">Upload CV</label>
+        <input type="file" class="form-control" id="cv" accept=".pdf,.doc,.docx" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100" id="register-btn">Register</button>
+
+      <div class="mt-3 text-center">
+        Already have an account?
+        <span class="toggle-link" id="show-login">Login here</span>
+      </div>
+    </form>
+  </div>
+
+  <!-- External JS -->
+  <script src="../js/login-registor.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Profile</title>
+  <link
+    href="../css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+   <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Student Profile</a>
+      <div class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a id="dashboard-link" class="nav-link" href="#">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <button id="logout-btn" class="btn btn-danger btn-sm">Logout</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5">
+    <h2 class="mb-4">Update Your Profile</h2>
+
+    <form id="student-profile-form">
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="full-name" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="full-name" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="department" class="form-label">Department</label>
+          <input type="text" class="form-control" id="department" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="year-of-study" class="form-label">Year of Study</label>
+          <input type="number" class="form-control" id="year-of-study" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="institute-name" class="form-label">Institute Name</label>
+          <input type="text" class="form-control" id="institute-name" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="phone" class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" id="phone" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="cv-upload" class="form-label">Upload CV (PDF only)</label>
+          <input type="file" class="form-control" id="cv-upload" accept=".pdf" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="username" class="form-label">Username</label>
+          <input type="text" class="form-control" id="username" required />
+        </div>
+
+        <!-- Password Change Section -->
+        <div class="col-md-6 mb-3">
+          <label for="current-password" class="form-label">Current Password</label>
+          <input type="password" class="form-control" id="current-password" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="new-password" class="form-label">New Password</label>
+          <input type="password" class="form-control" id="new-password" required />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="confirm-password" class="form-label">Confirm New Password</label>
+          <input type="password" class="form-control" id="confirm-password" required />
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-success">Update Profile</button>
+    </form>
+  </main>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/student-profile.js"></script>
+</body>
+</html>
